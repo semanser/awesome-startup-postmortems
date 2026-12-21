@@ -28,3 +28,4 @@ Contributions are welcome.
 - [Post-mortem of our 1st YC startup: a Reverse ETL](https://www.getlago.com/blog/post-mortem-of-our-1st-yc-startup-a-reverse-etl)
 - [Startup Diary: Read, listen and research to avoid fatal mistakes](https://www.independent.ie/business/technology/startup-diary-read-listen-and-research-to-avoid-fatal-mistakes/37107083.html)
 - [Startup Lessons I Needed to Learn First Hand (But Maybe You Don’t)](https://www.nancyhua.com/2020/10/01/startup-lessons-i-needed-to-learn-first-hand-but-maybe-you-dont/)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. ReMynd Teams gives teams weekly reports on replaceable busywork and workflows; stored on your computer by default.
